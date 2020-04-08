@@ -3,3 +3,4 @@
 * [Use Cases](https://github.com/Galshalom5/Social-Trip/wiki/Use-Cases)
 * [SRS-Software Requirements Specification](https://github.com/Galshalom5/Social-Trip/wiki/SRS-Software-Requirements-Specification)
 * [SDS - Software Design Specification](https://github.com/Galshalom5/Social-Trip/wiki/SDS-Software-Design-Specification)
+* [Test Plan](https://github.com/Galshalom5/Social-Trip/wiki/Test-Plan)
