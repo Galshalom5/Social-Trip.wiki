@@ -11,7 +11,7 @@
 | Preconditions: | |
 | Postconditions: | |
 | Basic Flow: |When the actor click on the trips tab, the screen content switch to trip list from trips tab|
-| Alternative Flow: | |
+
 
 
 | Use Case ID:  |02|
@@ -23,7 +23,7 @@
 | Preconditions: | |
 | Postconditions: |actor filled all the input fields that required for the trip|
 | Basic Flow: |When the actor click on register button, screen content switch to registration form, actor required to fill all the inputs in the registration form and submit.|
-| Alternative Flow: | |
+
 
 
 | Use Case ID:  |03|
@@ -35,7 +35,6 @@
 | Preconditions: |Register for a trip|
 | Postconditions: |actor filled all the input fields that required, confirmation email will be send to the actor|
 | Basic Flow: |System will send payment link after Admin confirmed the registration,Actor will need to fill credit card details |
-| Alternative Flow: | |
 
 
 | Use Case ID:  |04|
@@ -47,7 +46,7 @@
 | Preconditions: | |
 | Postconditions: | |
 | Basic Flow: |When the actor click on the Gallery tab, the screen content switch to Gallery view |
-| Alternative Flow: | |
+
 
 
 
@@ -61,7 +60,7 @@
 | Preconditions: | |
 | Postconditions: |actor filled all the input fields that required, confirmation email will be send to the actor|
 | Basic Flow: |When the actor click on the Donate tab, the screen content switch to Donate form. |
-| Alternative Flow: | |
+
 
 
 | Use Case ID:  |06|
@@ -74,7 +73,7 @@
 | Preconditions: | |
 | Postconditions: |actor filled all the input fields that required ,confirmation email will be send to the actor, email including actor Details will be send to the system manger |
 | Basic Flow: |When the actor click on the contactUs tab, the screen content switch to contactUs form.|
-| Alternative Flow: | |
+
 
 
 | Use Case ID:  |07|
@@ -86,7 +85,6 @@
 | Preconditions: | |
 | Postconditions: |admin filled userName and password as required|
 | Basic Flow: | When Admin click on the Admin section, screen switch to login form for admin|
-| Alternative Flow: | |
 
 
 | Use Case ID:  |08|
@@ -98,7 +96,7 @@
 | Preconditions: |Admin logged in|
 | Postconditions: |the Authentication of files succeed for adding operation |
 | Basic Flow: |When Admin logged in and click on editGallery tab, screen content switch to editGallery tab content|
-| Alternative Flow: | |
+
 
 
 | Use Case ID:  |09|
@@ -110,4 +108,4 @@
 | Preconditions: |Admin logged in|
 | Postconditions: |Admin filled all the input fields that required for adding trip|
 | Basic Flow: |When Admin logged in and click on EditTripList tab, screen content switch to EditTripList tab content|
-| Alternative Flow: | |
+
