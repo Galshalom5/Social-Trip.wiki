@@ -13,7 +13,7 @@ The goal of the design page is:
 * Realizing preparation clearly code
 * Focus on the developments we should think about in advance before we start coding.
 ## 2. Architecture Diagrams
-
+![](https://user-images.githubusercontent.com/44848577/81478408-e2847c00-9225-11ea-9525-e664b473fbb0.png)
 ***
 ## 3. Class Diagrams
 
