@@ -1,1 +1,1 @@
-![מפגש בלב המדבר](https://scontent.fhfa1-2.fna.fbcdn.net/v/l/t1.0-9/52188189_306915003352836_1784904729369772032_n.jpg?_nc_cat=100&_nc_sid=dd9801&_nc_ohc=Bh75f6WPdNoAX-Mgm_0&_nc_ht=scontent.fhfa1-2.fna&oh=27cd682cdcb5c75e3110a0e620277375&oe=5EB26012)
+.
