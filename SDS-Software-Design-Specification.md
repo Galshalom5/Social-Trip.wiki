@@ -16,5 +16,5 @@ The goal of the design page is:
 ![](https://user-images.githubusercontent.com/44848577/81478408-e2847c00-9225-11ea-9525-e664b473fbb0.png)
 ***
 ## 3. Class Diagrams
-
+![](https://user-images.githubusercontent.com/44848577/81478510-aa316d80-9226-11ea-9d1b-a403182f49fd.png)
 ***
