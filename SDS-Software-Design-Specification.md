@@ -19,4 +19,14 @@ The goal of the design page is:
 ![](https://user-images.githubusercontent.com/44848577/81478510-aa316d80-9226-11ea-9d1b-a403182f49fd.png)
 ***
 ## 4. Risk Management
-| | risk| Description of risk| Owner | Possible impact | Prob % | Impact (L,M,H,VH) | Mitigation plan / Contingency plan |
+| |risk| |Description of risk| Owner | Possible impact | Prob % | Impact (L,M,H,VH) | Mitigation plan / Contingency plan |
+| Test ID:  |01|
+| ------------- | ------------- |
+| Date Last Updated: |27/06/2020|
+| Test Description: |Upload the same photo twice. |
+| Pre Conditions: |Upload event Functionality works properly.|
+| Test Steps: |1. Enter Admin area 2. Upload event |
+| Test Data(inputs): |Photo path |
+| Expected Results: | Upload the event and the photo to the firebase. |
+| Actual Results: |Photo was uploaded.|
+| Pass / Fail: | Pass|
