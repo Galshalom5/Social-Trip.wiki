@@ -5,7 +5,8 @@
 | Date Last Updated: |27/06/2020|
 | Test Description: |Upload the same photo twice. |
 | Pre Conditions: |Upload event Functionality works properly.|
-| Test Steps: |1. Enter Admin area 2. Upload event |
+| Test Steps: |1. Enter Admin area
+ 2. Upload event |
 | Test Data(inputs): |Photo path |
 | Expected Results: | Upload the event and the photo to the firebase. |
 | Actual Results: |Photo was uploaded.|
