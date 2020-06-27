@@ -26,4 +26,4 @@ The goal of the design page is:
 | 3: | The client will want to add some features during the code writing | PO | Depending on the number of requests and their complexity - reasonable requests should not create a problem, and complicated requests may create a tight schedule and may cause a delay | 60% | M | Before starting the project we will ask you for all the features that the customer is interested in |
 | 4: |Time Shortage |  | Product quality | Project Manager | 40% | H | Expectations management with the client along the way, maintenance of realistic goals |
 | 5: | The project's team will not be able to create communication between the website and the database | All Programmers | Delay or even cancel less important features | 25% | VH | Giving maximum attention to solving the problem |
-| 6: | Machines Breaking | All Programmers | Delay in schedule | 10% | L | Back up all data & progress in GitHub |
+| 6: | Machines Breaking | All Programmers | Delay in schedule | 10% | #d73a49, $bg-red | Back up all data & progress in GitHub |
