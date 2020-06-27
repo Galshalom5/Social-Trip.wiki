@@ -18,3 +18,5 @@ The goal of the design page is:
 ## 3. Class Diagrams
 ![](https://user-images.githubusercontent.com/44848577/81478510-aa316d80-9226-11ea-9d1b-a403182f49fd.png)
 ***
+## 4. Risk Management
+| | risk| Description of risk| Owner | Possible impact | Prob % | Impact (L,M,H,VH) | Mitigation plan / Contingency plan |
