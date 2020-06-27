@@ -19,13 +19,11 @@ The goal of the design page is:
 ![](https://user-images.githubusercontent.com/44848577/81478510-aa316d80-9226-11ea-9d1b-a403182f49fd.png)
 ***
 ## 4. Risk Management
-| |risk| Description of risk| Owner | Possible impact | Prob % | Impact (L,M,H,VH) | Mitigation plan / Contingency plan |
-| :---         |     :---:      |  :---:      |:---:      |:---:      |:---:      |  :---:      |      ---: |
-| Date Last Updated: |27/06/2020|
-| Test Description: |Upload the same photo twice. |
-| Pre Conditions: |Upload event Functionality works properly.|
-| Test Steps: |1. Enter Admin area 2. Upload event |
-| Test Data(inputs): |Photo path |
-| Expected Results: | Upload the event and the photo to the firebase. |
-| Actual Results: |Photo was uploaded.|
-| Pass / Fail: | Pass|
+| | Description of risk| Owner | Possible impact | Prob % | Impact (L,M,H,VH) | Mitigation plan / Contingency plan |
+| :---         |     :---:      | :---:      | :---:      | :---:      |  :---:      |      ---: |
+| 1: | Client lack of confidence in his desires and needs| Project Manager | Customer dissatisfaction | 85% | H | start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible |
+| 2: | New Technology | All Programmers | Development problems | 70% | VH | Take an online Mean course Build Prototype |
+| 3: | The client will want to add some features during the code writing | PO | Depending on the number of requests and their complexity - reasonable requests should not create a problem, and complicated requests may create a tight schedule and may cause a delay | 60% | M | Before starting the project we will ask you for all the features that the customer is interested in |
+| 4: |1. Enter Admin area 2. Upload event |
+| 5: |Photo path |
+| 6: | Upload the event and the photo to the firebase. |
