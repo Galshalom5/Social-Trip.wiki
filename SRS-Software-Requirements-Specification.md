@@ -9,10 +9,6 @@
 
 *  The system needs to allow the manager view, update and add the details of schedules trips
 
-* The system needs to accept payment for new trips or donation.
-
-* The system needs to work in Hebrew, Arabic, English oriented environment.
-
 *  Privacy – only the manager can review the trip forms and payment details.
 
 * Error massage handling.
