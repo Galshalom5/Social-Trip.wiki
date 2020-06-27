@@ -1,5 +1,5 @@
 # Use Case Diagram
-![](https://github.com/Galshalom5/Social-Trip/issues/1#issuecomment-650569106)
+![](https://github.com/Galshalom5/Social-Trip/issues/16#issue-646695537)
 # Use Case Template
 | Use Case ID:  |01|
 | ------------- | ------------- |
