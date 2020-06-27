@@ -3,26 +3,51 @@
 # Use Case Template
 | Use Case ID:  |01|
 | ------------- | ------------- |
-| Use Case Name: |View Trip List |
-| Date Last Updated: |19/04/20|
+| Use Case Name: |View Trip List & Registration |
+| Date Last Updated: |27/06/2020|
 | | |
 | Actor: |User|
-| Description: |The use case allows the actor to view the scheduled trips. |
+| Description: |The use case allows the actor to view the scheduled trips and register for scheduled trip. |
 | Preconditions: | |
-| Postconditions: | |
+| Postconditions: | actor filled all the input fields that required for the trip |
 | Basic Flow: |When the actor click on the trips tab, the screen content switch to trip list from trips tab|
 
 
 
 | Use Case ID:  |02|
 | ------------- | ------------- |
-| Use Case Name: |Register for a trip |
-| Date Last Updated: |19/04/20|
+| Use Case Name: |View Gallery |
+| Date Last Updated: |27/06/2020|
 | Actor: |User|
-| Description: |The use case allows the actor to register for scheduled trip. |
+| Description: |The use case allows the actor to view all trips. |
 | Preconditions: | |
-| Postconditions: |actor filled all the input fields that required for the trip|
-| Basic Flow: |When the actor click on register button, screen content switch to registration form, actor required to fill all the inputs in the registration form and submit.|
+| Postconditions: | |
+| Basic Flow: |When the actor click on the Gallery tab, the screen content switch to Gallery view |
+
+
+
+| Use Case ID:  |03|
+| ------------- | ------------- |
+| Use Case Name: |About Us |
+| Date Last Updated: |27/06/2020|
+| Actor: |User|
+| Description: |The use case allows the actor to read our story |
+| Preconditions: | |
+| Postconditions: ||
+| Basic Flow: |When the actor click on the about us tab, the screen content switch to read story view|
+
+
+
+| Use Case ID:  |04|
+| ------------- | ------------- |
+| Use Case Name: |Contact Us |
+| Date Last Updated: |19/04/20|
+| | |
+| Actor: |User|
+| Description: |The use case allows the actor to contact the system manger |
+| Preconditions: | |
+| Postconditions: |actor filled all the input fields that required ,confirmation email will be send to the actor, email including actor Details will be send to the system manger |
+| Basic Flow: |When the actor click on the contactUs tab, the screen content switch to contactUs form.|
 
 
 
@@ -37,15 +62,7 @@
 | Basic Flow: |System will send payment link after Admin confirmed the registration,Actor will need to fill credit card details |
 
 
-| Use Case ID:  |04|
-| ------------- | ------------- |
-| Use Case Name: |View Gallery |
-| Date Last Updated: |19/04/20|
-| Actor: |User|
-| Description: |The use case allows the actor to view all trips. |
-| Preconditions: | |
-| Postconditions: | |
-| Basic Flow: |When the actor click on the Gallery tab, the screen content switch to Gallery view |
+
 
 
 
@@ -63,16 +80,7 @@
 
 
 
-| Use Case ID:  |06|
-| ------------- | ------------- |
-| Use Case Name: |Contact Us |
-| Date Last Updated: |19/04/20|
-| | |
-| Actor: |User|
-| Description: |The use case allows the actor to contact the system manger |
-| Preconditions: | |
-| Postconditions: |actor filled all the input fields that required ,confirmation email will be send to the actor, email including actor Details will be send to the system manger |
-| Basic Flow: |When the actor click on the contactUs tab, the screen content switch to contactUs form.|
+
 
 
 
