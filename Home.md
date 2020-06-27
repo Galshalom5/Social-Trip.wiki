@@ -3,19 +3,15 @@
 
 ***
 ## **About the organization**
-מסע חברתי זהו ארגון מבית ״רוח נכון״ שמטרתו ליצור מפגשים דרך מסעות 
-וסיורים במדבר ובארץ ישראל עבור סטודנטים, משפחות וצעירים
- מאוכלוסיות מנוגדות בחברה הישראלית כגון: חרדים, חילונים, ערבים ויהודים.
+"Social Trip" is an organization through "True Spirit" that aims to create meetings through desert hikes and tours in Israel for students, families and young people from opposing populations in Israeli society such as: ultra-Orthodox, secular, Arab and Jewish.  
 ***
 ## **organization activities**
-דרך המסעות והסיורים המשתתפים עוברים תהליך של הכרת האני העצמי והכרת האחר ללא מסכות ותחפושות, אלא כבני אדם פשוטים. במסעות עוברים המשתתפים סדנאות של רוח ואומנות, מסעות רגליים, שיחות אישיות, סיעור מוחות על דעות קדומות וסטראוטיפים, הצפה של פחדים מהאחר וכו'.
-לאחר המסע המשותף נמחקות הדעות הקדומות על האחר ונוצרת חשיפה לכליםבעולם היזמות, התנדבות ושיתופי פעולה בתחומי החברה והכלכלה לטובת ריפוי 
-כלל החברה הישראלית ושגשוגה.
+Through the journeys and tours the participants would explore their own true self image and the other without the social masks and disguises, but as simple human beings. 
+Through these travels the participants will take part in spiritual and art workshops, hikes and intimate discussions, Brainstorming regarding prejudice and stereotyping, and the intense fears from the other, etc.
+The outcome of group journey is that prejudice over the other is erased which creates a social and the economic base to build entrepreneurship, volunteering and collaboration for prosperity and the benefit of the entire Israeli society.
 ***
-
 ## **About the project**
-הפרוייקט מספק אתר תדמית המהווה כרטיס ביקור דיגיטלי עבור הארגון. 
-האתר מכיל תוכן מתחלף כגון:  תמונות וסרטונים ממסעות קודמים, מסעות עתידיים , סיורים ופעילויות .  
+The project provides a corporate website that is a digital business card for the organization. The site provides alternate content such as: photos and videos from past trips, future trips, tours and activities.
 ***
 
 
